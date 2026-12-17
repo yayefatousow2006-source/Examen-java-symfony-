@@ -1,0 +1,1 @@
+package factory; echo. echo import entity.Entite; echo. echo public class EntiteFactory { echo     public static Entite creer(int id, String libelle) { echo         return new Entite(id, libelle); echo     } echo }
