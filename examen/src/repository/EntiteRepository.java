@@ -1,1 +1,16 @@
-package repository; echo. echo import java.util.ArrayList; echo import java.util.List; echo. echo public class EntiteRepository<T> { echo     private final List<T> items = new ArrayList<>(); echo. echo     public void save(T item) { echo         items.add(item); echo     } echo. echo     public List<T> findAll() { echo         return new ArrayList<>(items); echo     } echo }
+package repository;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class EntiteRepository<T> {
+    private final List<T> items = new ArrayList<>();
+
+    public void save(T item) {
+        items.add(item);
+    }
+
+    public List<T> findAll() {
+        return new ArrayList<>(items);
+    }
+}

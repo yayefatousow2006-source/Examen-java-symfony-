@@ -1,1 +1,20 @@
-package service; echo. echo import java.util.List; echo import repository.EntiteRepository; echo. echo public class EntiteService<T> { echo     private final EntiteRepository<T> repository; echo. echo     public EntiteService(EntiteRepository<T> repository) { echo         this.repository = repository; echo     } echo. echo     public void ajouter(T item) { echo         repository.save(item); echo     } echo. echo     public List<T> lister() { echo         return repository.findAll(); echo     } echo }
+package service;
+
+import java.util.List;
+import repository.EntiteRepository;
+
+public class EntiteService<T> {
+    private final EntiteRepository<T> repository;
+
+    public EntiteService(EntiteRepository<T> repository) {
+        this.repository = repository;
+    }
+
+    public void ajouter(T item) {
+        repository.save(item);
+    }
+
+    public List<T> lister() {
+        return repository.findAll();
+    }
+}
